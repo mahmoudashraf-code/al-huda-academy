@@ -10,3 +10,9 @@ node_modules/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local dev tooling
+.claude/
+
+# Supabase CLI local state
+supabase/.temp/
